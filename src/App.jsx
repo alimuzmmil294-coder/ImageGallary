@@ -9,6 +9,7 @@ import Hero from "./Component/HeroSection/Hero";
 import Products from "./Component/Product/Products";
 import PracticeProduct from "./Component/PracticeProduct/PracticeProduct";
 import Products2 from "./Component/Products2/Products2";
+import ImageGallary from "./ImageGallary";
 
 const App = () => {
   const [search, setSearch] = useState("");
@@ -30,7 +31,8 @@ const App = () => {
 
       {/* <PracticeProduct /> */}
 
-      <Products2/>
+      {/* <Products2 /> */}
+      <ImageGallary />
     </div>
   );
 };
