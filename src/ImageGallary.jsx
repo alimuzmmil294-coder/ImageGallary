@@ -88,7 +88,7 @@ const ImageGallary = () => {
           }}
           className="text-2xl underline cursor-pointer w-fit mx-auto "
         >
-          Hassan Ali
+          Hassan Ali Khan
         </h2>
       </div>
     </div>
